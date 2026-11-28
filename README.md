@@ -8,7 +8,7 @@ Design Engineer, problem solving within complex systems... Imagining solutions f
 - Redesigning my portfolio: Next.js 15 + Tailwind 4 + Motion → [portfolio-chops](https://github.com/acaspx/portfolio-chops)
 
 **Stack**
-TypeScript · React/Next.js · Tailwind · Motion · SwiftUI · shadcn/ui · Figma · Cursor
+TypeScript · React/Next.js · Tailwind · Motion · SwiftUI · shadcn/ui · Figma · Codex
 
 **Elsewhere**
 
