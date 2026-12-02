@@ -1,5 +1,3 @@
-# Anton Castro
-
 Design Engineer, problem solving within complex systems... Imagining solutions from real world applications for our digital experiences
 
 Tinkering, [Corral-howdy](https://github.com/acaspx/Corral-howdy) An easy to use GUI, for managing and deploying all of your personal agents.
