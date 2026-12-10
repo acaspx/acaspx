@@ -7,4 +7,4 @@ Building, agentic AI at Custoria Labs for collectors, hobbyist, and businesses o
 Redesigning, my portfolio: Next.js 15 + Tailwind 4 + Motion → [portfolio-chops](https://github.com/acaspx/portfolio-chops)
 
 
-[Portfolio](https://studio-acaspx.framer.website) · [X](https://x.com/studioacas)
+[Portfolio](https://studioacas.com/) · [X](https://x.com/studioacas)
